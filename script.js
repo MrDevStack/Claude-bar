@@ -1,4 +1,4 @@
-// Original project by x.com/thespiderdev
+// Original project by
 "use strict";
 (() => {
   const clamp = (x, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, x));
